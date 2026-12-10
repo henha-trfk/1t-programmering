@@ -34,7 +34,7 @@ if h == b:
     print("h er lik b"),
 
 if h <=d and f >= g:
-    print("h er mindre enn eller lik d og f er større enn eller lik a")
+    print("h er mindre enn eller lik d og f er større enn eller lik g")
 
 a = a + b # hva gjør denne linja?
 
